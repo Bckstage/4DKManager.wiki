@@ -1,15 +1,15 @@
 # Changelog
 
 ## [Beta 1] 2017-03-08
-Dit is de eerste changelog op Github.
+This is the first changelog made on Github.
 
-**Nieuw**
-- Wiki pagina aangemaakt
-- Admin beheertools aan dashboard toegevoegd
-- Nieuw deelnemeroverzicht met beheertools
+**New**
+- Created new Wiki page
+- Added Admin tools to dashboard
+- Added new Client Overview page with tools
 
-**Opgelost**
-- Database Migrations zijn up-to-date
+**Fixed**
+- Updated PHP Laravel Database Migrations
 
-**Veranderd**
-- Readme.md is voorzien van betere documentatie
+**Changed**
+- Readme.md has been well documented
