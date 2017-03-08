@@ -1,5 +1,8 @@
 # Changelog
 
+
+***
+
 ## [Beta 1] 2017-03-08
 This is the first changelog made on Github.
 
